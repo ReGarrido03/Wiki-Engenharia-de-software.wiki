@@ -45,7 +45,7 @@ Alunos desmotivam rápido, e personal trainers têm pouco controle dos treinos. 
 
 ## 2. Contexto de Negócio e Processos
 
-Talvez para uma pessoa que nunca esteve em contato com atividade física o primeiro contato com essa vida seja difícil. Tendo isso em vista, o software visa facilitar tanto a vida do personal trainer, quanto ajudar o aluno a se motivar a levar uma vida mais saudável e seguir fazendo atividades físicas, através da implementação da gamificação.
+Talvez para uma pessoa que nunca esteve em contato com atividade física, o primeiro contato com essa vida seja difícil. Tendo isso em vista, o software visa facilitar tanto a vida do personal trainer, quanto ajudar o aluno a se motivar a levar a hábitos mais saudáveis e seguir fazendo atividades físicas, através da implementação da gamificação.
 
 ### 2.1 Modelo de Negócio Proposto
 
