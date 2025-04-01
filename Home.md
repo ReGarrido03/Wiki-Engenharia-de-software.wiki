@@ -35,7 +35,7 @@ Aumentar a paixão das pessoas por atividade física e facilitar o controle dos 
 
 ### 1.1 Necessidade de Negócio
 
-Muitos alunos perdem a motivação rapidamente, e os personal trainers têm dificuldade em acompanhar seus treinos, resultando em poucos resultados. O uso de planilhas manuais torna o controle ineficiente, levando à desorganização e desmotivação. Para solucionar isso, o software facilitará o acompanhamento dos treinos e incluirá um sistema de pontos e ranking para incentivar a participação. Além disso, detectará a duração real dos treinos, evitando fraudes e tornando o processo mais justo e eficiente.
+Alunos desmotivam rápido, e personal trainers têm pouco controle dos treinos. O software ajudará no acompanhamento, organização e motivação com um sistema de pontos e ranking, além de detectar a duração real dos treinos para evitar fraudes.
 
 ### 1.2 Visão Atual do Negócio
 
