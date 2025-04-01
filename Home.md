@@ -45,9 +45,7 @@ Alunos desmotivam rápido, e personal trainers têm pouco controle dos treinos. 
 
 ## 2. Contexto de Negócio e Processos
 
-O mercado de musculação e treinamento personalizado cresce constantemente, mas muitos personal trainers ainda enfrentam desafios na gestão e acompanhamento eficiente de seus alunos. A falta de ferramentas especializadas dificulta o controle da frequência, a evolução dos treinos e a motivação dos alunos, resultando em menor engajamento e desistências.
-Para solucionar esses problemas, este projeto propõe o desenvolvimento de um aplicativo que conecta personal trainers e alunos em uma plataforma integrada. O sistema permitirá a criação e o monitoramento de treinos, além de um ranking gamificado baseado na frequência real dos alunos. Com um mecanismo de detecção de tempo de treino, o app evitará fraudes e garantirá que a pontuação reflita o esforço verdadeiro dos usuários. Desta forma, a solução busca melhorar o acompanhamento dos treinos, incentivar a constância e otimizar a comunicação entre personal e aluno.
-
+Talvez para uma pessoa que nunca esteve em contato com atividade física o primeiro contato com essa vida seja difícil. Tendo isso em vista, o software visa facilitar tanto a vida do personal trainer, quanto ajudar o aluno a se motivar a levar uma vida mais saudável e seguir fazendo atividades físicas, através da implementação da gamificação.
 
 ### 2.1 Modelo de Negócio Proposto
 
