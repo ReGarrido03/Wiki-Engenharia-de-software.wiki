@@ -31,7 +31,7 @@
 
 ## 1. Objetivo
 
-Atualmente, personal trainers enfrentam dificuldades para acompanhar e motivar seus alunos, utilizando ferramentas limitadas e pouco integradas. O projeto propõe o desenvolvimento de um aplicativo de musculação que conecta o personal trainer aos seus alunos em um único ambiente, permitindo o acompanhamento de treinos, evolução e frequência. O app contará com um sistema de ranking baseado em pontos, incentivando os alunos por meio da gamificação. Assim, busca-se melhorar o engajamento, o controle de treinos e a comunicação entre personal e aluno.
+Aumentar a paixão das pessoas por atividade física e facilitar o controle dos personal trainers sobre o treino e evolução de seus alunos.
 
 ### 1.1 Necessidade de Negócio
 
