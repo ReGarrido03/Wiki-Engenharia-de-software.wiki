@@ -35,7 +35,7 @@ Atualmente, personal trainers enfrentam dificuldades para acompanhar e motivar s
 
 ### 1.1 Necessidade de Negócio
 
-Hoje, muitos personal trainers têm dificuldade em acompanhar de perto a evolução de seus alunos e manter a motivação deles ao longo dos treinos. A maioria ainda usa planilhas ou anotações manuais, o que torna o processo cansativo e pouco prático. Além disso, sem um acompanhamento constante, os alunos acabam desanimando e faltando aos treinos. Pensando nisso, o software será desenvolvido para facilitar a comunicação entre personal e aluno, organizar os treinos de forma simples e criar um sistema de pontos e ranking que incentive a participação ativa. Para garantir a justiça no ranking, o aplicativo será capaz de detectar o tempo real de duração do treino, desconsiderando tentativas de fraude, como iniciar e finalizar o treino em poucos segundos só para ganhar pontos. Assim, o processo se torna mais transparente e motivador e eficiente para todos.
+Hoje, muitos personal trainers enfrentam dificuldades para monitorar a evolução dos alunos e manter sua motivação. O uso de planilhas e anotações manuais torna o processo cansativo e pouco prático. Sem um acompanhamento constante, os alunos podem desanimar e faltar aos treinos. Para resolver isso, o software facilitará a comunicação, organizará os treinos e implementará um sistema de pontos e ranking para incentivar a participação. Além disso, para garantir justiça no ranking, o aplicativo detectará a duração real do treino, evitando fraudes. Isso tornará o processo mais transparente, motivador e eficiente.
 
 ### 1.2 Visão Atual do Negócio
 
