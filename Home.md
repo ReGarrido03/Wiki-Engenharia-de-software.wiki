@@ -50,7 +50,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 2.1 Modelo de Negócio Proposto
 
-![Screenshot 2025-03-18 204859](https://github.com/user-attachments/assets/bb97f651-093f-433d-bb85-cc9420d93f84)
+![Captura de tela 2025-04-02 222308](https://github.com/user-attachments/assets/3282c99a-e840-4523-a818-8a691a3c257b)
 
 ### 2.2 Diagrama de classe de domínio
 
