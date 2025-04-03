@@ -39,9 +39,10 @@ Alunos desmotivam rápido, e personal trainers têm pouco controle dos treinos. 
 
 ### 1.2 Visão Atual do Negócio
 
-![Screenshot 2025-03-18 202603](https://github.com/user-attachments/assets/245d2434-4c9d-4c3a-8963-9c1e4f160710)
+![Captura de tela 2025-04-02 220645](https://github.com/user-attachments/assets/92f0d2fe-d90d-44d4-a935-47a3faa5281b)
 
 ---
+
 
 ## 2. Contexto de Negócio e Processos
 
