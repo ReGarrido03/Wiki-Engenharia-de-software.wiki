@@ -39,7 +39,7 @@ Alunos desmotivam rápido, e personal trainers têm pouco controle dos treinos. 
 
 ### 1.2 Visão Atual do Negócio
 
-![Captura de tela 2025-04-02 220645](https://github.com/user-attachments/assets/92f0d2fe-d90d-44d4-a935-47a3faa5281b)
+![Screenshot 2025-04-06 210903](https://github.com/user-attachments/assets/0dca7043-d14a-454e-92b5-6f714041d3ee)
 
 ---
 
@@ -78,7 +78,15 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 [Inserir diagrama]
 
 ### 3.4 Protótipo
-[Inserir protótipo]
+![WhatsApp Image 2025-04-06 at 21 04 56](https://github.com/user-attachments/assets/b3318a8f-0516-432e-8602-1e6c7ea5d7a2)
+![WhatsApp Image 2025-04-06 at 21 05 35](https://github.com/user-attachments/assets/59cd57eb-8612-42c7-8ec5-766534846c62)
+![WhatsApp Image 2025-04-06 at 21 07 06](https://github.com/user-attachments/assets/a0dcc0b3-f3ec-41ff-8cee-28652e345883)
+![WhatsApp Image 2025-04-06 at 21 08 07](https://github.com/user-attachments/assets/31f8a674-e499-43b7-ae2a-bb02c1f89542)
+![WhatsApp Image 2025-04-06 at 21 08 45](https://github.com/user-attachments/assets/bca5bb4b-76ac-4cfb-91cd-2f24944029e9)
+![WhatsApp Image 2025-04-06 at 21 09 16](https://github.com/user-attachments/assets/869941cb-5868-41ae-9167-1b191199de77)
+![WhatsApp Image 2025-04-06 at 21 10 09](https://github.com/user-attachments/assets/36450ebf-0c92-466f-8fd8-b6b47d7f8e6b)
+
+
 
 ### 3.5 Requisitos Funcionais
 | ID  | Descrição |
