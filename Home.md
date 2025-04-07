@@ -92,9 +92,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![Screenshot 2025-04-06 220240](https://github.com/user-attachments/assets/2e25e36f-b66c-42f1-80f0-8aeb825a9731)
 
 ### 3.6 Requisitos Não Funcionais
-| ID  | Descrição | Classificação |
-|-----|------------|--------------|
-| RNF1 | - | - |
+![Screenshot 2025-04-06 220942](https://github.com/user-attachments/assets/9102942a-b38d-4861-b804-57005a8b217b)
 
 ---
 
