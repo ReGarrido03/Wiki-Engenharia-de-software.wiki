@@ -89,10 +89,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 
 ### 3.5 Requisitos Funcionais
-| ID  | Descrição |
-|-----|------------|
-| RF1 | - |
-| RF2 | - |
+![Screenshot 2025-04-06 220240](https://github.com/user-attachments/assets/2e25e36f-b66c-42f1-80f0-8aeb825a9731)
 
 ### 3.6 Requisitos Não Funcionais
 | ID  | Descrição | Classificação |
