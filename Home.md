@@ -60,22 +60,13 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ## 3. Casos de Uso e Requisitos
 
-![Screenshot 2025-04-06 214914](https://github.com/user-attachments/assets/966aad73-860e-4194-a3a2-9357b56c0182)
-
 ### 3.1 Diagrama de Casos de Uso
-[Inserir diagrama]
+![Screenshot 2025-04-06 214914](https://github.com/user-attachments/assets/67a8f065-a28c-49a6-bb0f-18dbe15faf45)
 
 ### 3.2 Especificação do Cenário de Caso de Uso (opcional)
-| Atributo         | Descrição |
-|-----------------|------------|
-| **Ator**        | - |
-| **Pré-condições** | - |
-| **Fluxo básico** | - |
-| **Fluxo alternativo 1** | - |
-| **Fluxo alternativo N** | - |
-| **Pós-condições** | - |
+![Screenshot 2025-04-06 215049](https://github.com/user-attachments/assets/e0579ce1-6beb-4093-9546-d25ce5a772f3)
 
-[Pode ser substituído por um diagrama de sequência]
+![Screenshot 2025-04-06 215155](https://github.com/user-attachments/assets/4d921315-1ffe-45f1-8a82-37369eec11fd)
 
 ### 3.3 Diagrama de Estados
 [Inserir diagrama]
