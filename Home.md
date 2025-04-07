@@ -54,7 +54,8 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 2.2 Diagrama de classe de domínio
 
-![aaaaa](https://github.com/user-attachments/assets/01448c0b-2538-43fa-9871-408a09a550e6)
+![WhatsApp Image 2025-04-06 at 21 43 33](https://github.com/user-attachments/assets/355fad52-fb97-4502-b0ec-1fa9e33129f8)
+
 ![aaa](https://github.com/user-attachments/assets/915467a9-9f03-4ad4-8b31-815c4a52146c)
 
 ## 3. Casos de Uso e Requisitos
