@@ -88,6 +88,8 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ![WhatsApp Image 2025-04-07 at 12 11 10](https://github.com/user-attachments/assets/2c1ffbf9-015a-4a8b-80e5-184930439192)
 
+![WhatsApp Image 2025-04-07 at 12 18 22](https://github.com/user-attachments/assets/e7a67f6e-cf45-4015-b8f0-f21c6ca8de1c)
+
 ![WhatsApp Image 2025-04-07 at 12 12 44 (1)](https://github.com/user-attachments/assets/af8fab4e-f385-49bd-9c63-de743f5d1ada)
 
 ![WhatsApp Image 2025-04-06 at 21 07 06](https://github.com/user-attachments/assets/a0dcc0b3-f3ec-41ff-8cee-28652e345883)
