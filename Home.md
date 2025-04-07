@@ -69,7 +69,9 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![Screenshot 2025-04-06 215155](https://github.com/user-attachments/assets/4d921315-1ffe-45f1-8a82-37369eec11fd)
 
 ### 3.3 Diagrama de Estados
-[Inserir diagrama]
+![Screenshot 2025-04-06 235938](https://github.com/user-attachments/assets/7802d7d1-2b8b-4542-8d6f-5154254571e5)
+
+![Screenshot 2025-04-06 235946](https://github.com/user-attachments/assets/00cb14d8-0eed-4c04-98f3-bb74a41da71f)
 
 ### 3.4 Protótipo
 ![WhatsApp Image 2025-04-06 at 21 04 56](https://github.com/user-attachments/assets/b3318a8f-0516-432e-8602-1e6c7ea5d7a2)
