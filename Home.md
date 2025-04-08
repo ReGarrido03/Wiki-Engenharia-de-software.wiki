@@ -38,6 +38,7 @@ Aumentar a paixão das pessoas por atividade física e facilitar o controle dos 
 Entidades: Aluno e Personal trainer
 
 Problema do Aluno: Desmotivam rapidamente 
+
 Problema do Persona trainers: têm pouco controle sobre a execução dos treinos.
 
 Causa: Falta de acompanhamento em tempo real, ausência de um sistema de engajamento e dificuldade em verificar a duração real dos treinos.
