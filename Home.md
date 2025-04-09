@@ -62,7 +62,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 2.2 Diagrama de classe de domínio
 
-![WhatsApp Image 2025-04-06 at 21 43 33](https://github.com/user-attachments/assets/355fad52-fb97-4502-b0ec-1fa9e33129f8)
+![Classe UML](https://github.com/user-attachments/assets/a5b2f11f-3af3-4ebf-bc22-617321e1cfc4)
 
 ![aaa](https://github.com/user-attachments/assets/915467a9-9f03-4ad4-8b31-815c4a52146c)
 
