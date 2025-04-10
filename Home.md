@@ -74,9 +74,9 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 
 ### 3.2 Especificação do Cenário de Caso de Uso (opcional)
-![Screenshot 2025-04-06 215049](https://github.com/user-attachments/assets/e0579ce1-6beb-4093-9546-d25ce5a772f3)
+![Screenshot 2025-04-10 003031](https://github.com/user-attachments/assets/9aa788b5-c88e-4cfb-b35d-8f7b17b9a51c)
 
-![Screenshot 2025-04-06 215155](https://github.com/user-attachments/assets/4d921315-1ffe-45f1-8a82-37369eec11fd)
+![Screenshot 2025-04-10 003126](https://github.com/user-attachments/assets/09327f1d-787a-4b86-8df2-5da33818e407)
 
 ### 3.3 Diagrama de Estados
 
