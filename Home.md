@@ -79,9 +79,10 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![Screenshot 2025-04-06 215155](https://github.com/user-attachments/assets/4d921315-1ffe-45f1-8a82-37369eec11fd)
 
 ### 3.3 Diagrama de Estados
-![Screenshot 2025-04-06 235938](https://github.com/user-attachments/assets/7802d7d1-2b8b-4542-8d6f-5154254571e5)
 
-![Screenshot 2025-04-06 235946](https://github.com/user-attachments/assets/00cb14d8-0eed-4c04-98f3-bb74a41da71f)
+![Screenshot 2025-04-10 002632](https://github.com/user-attachments/assets/2aabb4fc-e9b2-49c6-a0da-1759aa368ef1)
+
+![Screenshot 2025-04-10 002711](https://github.com/user-attachments/assets/5c77cb52-ad26-4895-ad56-6443cfb85b1a)
 
 ### 3.4 Protótipo
 O protótipo considera que o usuário já esta logado no sistema.
