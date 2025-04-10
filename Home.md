@@ -31,7 +31,7 @@
 
 ## 1. Objetivo
 
-Aumentar a paixão das pessoas por atividade física e facilitar o controle dos mentor sobre o treino e evolução de seus mentorados.
+Aumentar a paixão das pessoas por atividade física e facilitar o controle dos mentores sobre o treino e evolução de seus mentorados.
 ### 1.1 Necessidade de Negócio
 
 Entidades: mentorado e mentor
