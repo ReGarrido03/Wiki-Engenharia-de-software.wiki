@@ -63,9 +63,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ![Classe UML](https://github.com/user-attachments/assets/f29f3309-60d2-4d2c-a7de-41e39a7a01f5)
 
-
-
-![Captura de tela 2025-04-08 210921](https://github.com/user-attachments/assets/e46ce962-4c1c-40c5-beb2-919dc12c0803)
+![Screenshot 2025-04-10 002416](https://github.com/user-attachments/assets/4fc978a6-15b6-4c2d-b134-34aa945727eb)
 
 ## 3. Casos de Uso e Requisitos
 
