@@ -46,7 +46,7 @@ Solução: Software para auxiliar no acompanhamento e organização dos treinos,
 
 ### 1.2 Visão Atual do Negócio
 
-![Screenshot 2025-04-06 210903](https://github.com/user-attachments/assets/0dca7043-d14a-454e-92b5-6f714041d3ee)
+![Screenshot 2025-04-10 002516](https://github.com/user-attachments/assets/1ad374d5-f12e-40e5-a827-139ec34a920a)
 
 ---
 
@@ -57,7 +57,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 2.1 Modelo de Negócio Proposto
 
-![Screenshot 2025-04-06 233814](https://github.com/user-attachments/assets/691aa99f-ab5e-40e5-a474-a5e4bfcbfa65)
+![Screenshot 2025-04-10 002752](https://github.com/user-attachments/assets/6f132bf4-5295-468e-8224-0be2fd8a6c91)
 
 ### 2.2 Diagrama de classe de domínio
 
