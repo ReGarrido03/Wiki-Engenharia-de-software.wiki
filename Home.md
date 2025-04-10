@@ -31,15 +31,14 @@
 
 ## 1. Objetivo
 
-Aumentar a paixão das pessoas por atividade física e facilitar o controle dos personal trainers sobre o treino e evolução de seus alunos.
-
+Aumentar a paixão das pessoas por atividade física e facilitar o controle dos mentor sobre o treino e evolução de seus mentorados.
 ### 1.1 Necessidade de Negócio
 
-Entidades: Aluno e Personal trainer
+Entidades: mentorado e mentor
 
-Problema do Aluno: Desmotivam rapidamente 
+Problema do mentorado: Desmotivam rapidamente 
 
-Problema do Personal trainer: têm pouco controle sobre a execução dos treinos.
+Problema do mentor: têm pouco controle sobre a execução dos treinos.
 
 Causa: Falta de acompanhamento em tempo real, ausência de um sistema de engajamento e dificuldade em verificar a duração real dos treinos.
 
@@ -54,7 +53,7 @@ Solução: Software para auxiliar no acompanhamento e organização dos treinos,
 
 ## 2. Contexto de Negócio e Processos
 
-Talvez para uma pessoa que nunca esteve em contato com atividade física, o primeiro contato com essa vida seja difícil. Tendo isso em vista, o software visa facilitar tanto a vida do personal trainer, quanto ajudar o aluno a se motivar a levar a hábitos mais saudáveis e seguir fazendo atividades físicas, através da implementação da gamificação.
+Talvez para uma pessoa que nunca esteve em contato com atividade física, o primeiro contato com essa vida seja difícil. Tendo isso em vista, o software visa facilitar tanto a vida do mentor, quanto ajudar o mentorado a se motivar a levar a hábitos mais saudáveis e seguir fazendo atividades físicas, através da implementação da gamificação.
 
 ### 2.1 Modelo de Negócio Proposto
 
@@ -92,43 +91,43 @@ Inicio:
 
 ![WhatsApp Image 2025-04-06 at 21 04 56](https://github.com/user-attachments/assets/b3318a8f-0516-432e-8602-1e6c7ea5d7a2)
 
-Tela onde o aluno escolhe o personal:
+Tela onde o mentorado escolhe o mentor:
 
 ![WhatsApp Image 2025-04-07 at 11 53 34](https://github.com/user-attachments/assets/09f82f07-196a-4735-97f0-0bfdc6bdc5ea)
 
-Tela onde o aluno vê as especificações do personal:
+Tela onde o mentorado vê as especificações do mentor:
 
 ![WhatsApp Image 2025-04-07 at 11 58 07](https://github.com/user-attachments/assets/d0c7fbab-6939-44fe-9bee-19073c15e915)
 
-Tela de escolhas do aluno:
+Tela de escolhas do mentorado:
 
 ![WhatsApp Image 2025-04-06 at 21 05 35](https://github.com/user-attachments/assets/59cd57eb-8612-42c7-8ec5-766534846c62)
 
-Tela de escolhas do personal:
+Tela de escolhas do mentor:
 
 ![WhatsApp Image 2025-04-07 at 12 08 44](https://github.com/user-attachments/assets/bce133b9-353a-4ebe-b4a3-ba8e1a682299)
 
-Tela do personal para criar treinos:
+Tela do mentor para criar treinos:
 
 ![WhatsApp Image 2025-04-07 at 12 10 16](https://github.com/user-attachments/assets/f4ef9160-f5f8-407f-8426-04ae3adf697f)
 
-Tela do personal para gerenciamento dos alunos:
+Tela do mentor para gerenciamento dos mentorados:
 
 ![WhatsApp Image 2025-04-07 at 12 27 28](https://github.com/user-attachments/assets/e239b308-685b-4745-a9a6-2389f8a8d5dc)
 
-Tela do personal para editar treinos:
+Tela do mentor para editar treinos:
 
 ![WhatsApp Image 2025-04-07 at 12 29 05](https://github.com/user-attachments/assets/68eeaf7c-1b02-459b-bec0-b909cec97fb6)
 
-Tela do personal quando o aluno relata dor:
+Tela do mentor quando o mentorado relata dor:
 
 ![WhatsApp Image 2025-04-07 at 12 18 22](https://github.com/user-attachments/assets/e7a67f6e-cf45-4015-b8f0-f21c6ca8de1c)
 
-Ranking do personal (Visão do personal):
+Ranking do mentor (Visão do mentor):
 
 ![WhatsApp Image 2025-04-07 at 12 12 44 (1)](https://github.com/user-attachments/assets/af8fab4e-f385-49bd-9c63-de743f5d1ada)
 
-Treino do aluno:
+Treino do mentorado:
 
 ![WhatsApp Image 2025-04-06 at 21 07 06](https://github.com/user-attachments/assets/a0dcc0b3-f3ec-41ff-8cee-28652e345883)
 
@@ -144,7 +143,7 @@ Fim do exercício:
 
 ![WhatsApp Image 2025-04-06 at 21 09 16](https://github.com/user-attachments/assets/869941cb-5868-41ae-9167-1b191199de77)
 
-Ranking do personal (Visão do aluno):
+Ranking do mentor (Visão do mentorado):
 
 ![WhatsApp Image 2025-04-06 at 21 10 09](https://github.com/user-attachments/assets/36450ebf-0c92-466f-8fd8-b6b47d7f8e6b)
 
