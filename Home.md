@@ -91,11 +91,14 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![image](https://github.com/user-attachments/assets/d6480fed-cc30-4a2c-bb19-8c40f225ebd3)
 
 
+
 (Mentor) Cria assinatura:
+
 ![image](https://github.com/user-attachments/assets/98334584-3567-41a6-8bdd-5e066543ba3c)
 ![image](https://github.com/user-attachments/assets/6e606f7e-4d7f-4642-b86b-d046a3705d7f)
 
 (Mentorado) Faz assinatura: 
+
 ![image](https://github.com/user-attachments/assets/0a64fba6-fbd1-4a82-8ba6-787cf275932a)
 ![image](https://github.com/user-attachments/assets/85f543c8-8c2c-411b-af50-58b4cfeee0b7)
 ![image](https://github.com/user-attachments/assets/50f72696-c6b8-49f1-be00-6105c818229e)
@@ -109,23 +112,29 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![image](https://github.com/user-attachments/assets/2b96a8ce-932d-4f24-bd7a-5201f725b787)
 
 (Mentorado) Inicia treino:
+
 ![image](https://github.com/user-attachments/assets/5eadc9a1-742d-40e4-a811-a3424880f659)
 
 (Mentorado) Executa treino:
+
 ![image](https://github.com/user-attachments/assets/507519bb-e02f-4013-823e-13c69ba943d6)
 ![image](https://github.com/user-attachments/assets/782692dc-e485-4402-9127-d7db683352f8)
 
 (Mentorado) Finaliza treino:
+
 ![image](https://github.com/user-attachments/assets/7744346a-5cc0-446d-8baf-042174ded67b)
 
 (Mentorado) Relata dor:
+
 ![image](https://github.com/user-attachments/assets/e69f34c1-b215-4e69-8193-cee5a45b49cd)
 
 
 (Mentorado) Acompanhar resultado:
+
 ![image](https://github.com/user-attachments/assets/00a931a3-0d20-45ca-8185-6bbb4e074680)
 
 (Mentor) Acompanhar resultado:
+
 ![image](https://github.com/user-attachments/assets/c980a8bb-6b0a-4dde-8476-c96a66211988)
 
 
