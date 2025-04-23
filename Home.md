@@ -85,67 +85,51 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![Screenshot 2025-04-10 002711](https://github.com/user-attachments/assets/5c77cb52-ad26-4895-ad56-6443cfb85b1a)
 
 ### 3.4 Protótipo
-O protótipo considera que o usuário já esta logado no sistema.
 
-Inicio:
+(Mentor e Mentorado): Cadastro na plataforma:
+![image](https://github.com/user-attachments/assets/c9b9ab0f-086a-4f3a-b56b-8b13182aec38)
+![image](https://github.com/user-attachments/assets/d6480fed-cc30-4a2c-bb19-8c40f225ebd3)
 
-![WhatsApp Image 2025-04-06 at 21 04 56](https://github.com/user-attachments/assets/b3318a8f-0516-432e-8602-1e6c7ea5d7a2)
 
-Tela onde o mentorado escolhe o mentor:
+(Mentor) Cria assinatura:
+![image](https://github.com/user-attachments/assets/98334584-3567-41a6-8bdd-5e066543ba3c)
+![image](https://github.com/user-attachments/assets/6e606f7e-4d7f-4642-b86b-d046a3705d7f)
 
-![WhatsApp Image 2025-04-07 at 11 53 34](https://github.com/user-attachments/assets/09f82f07-196a-4735-97f0-0bfdc6bdc5ea)
+(Mentorado) Faz assinatura: 
+![image](https://github.com/user-attachments/assets/0a64fba6-fbd1-4a82-8ba6-787cf275932a)
+![image](https://github.com/user-attachments/assets/85f543c8-8c2c-411b-af50-58b4cfeee0b7)
+![image](https://github.com/user-attachments/assets/50f72696-c6b8-49f1-be00-6105c818229e)
+![image](https://github.com/user-attachments/assets/32bc5005-1921-411c-9047-24106bc4f74b)
 
-Tela onde o mentorado vê as especificações do mentor:
 
-![WhatsApp Image 2025-04-07 at 11 58 07](https://github.com/user-attachments/assets/d0c7fbab-6939-44fe-9bee-19073c15e915)
+(Mentor) Criar treino:
+![image](https://github.com/user-attachments/assets/a1ad75ca-be68-474a-bb15-5bb830bf928f)
 
-Tela de escolhas do mentorado:
+(Mentor) Atribuir treino:
+![image](https://github.com/user-attachments/assets/2b96a8ce-932d-4f24-bd7a-5201f725b787)
 
-![WhatsApp Image 2025-04-06 at 21 05 35](https://github.com/user-attachments/assets/59cd57eb-8612-42c7-8ec5-766534846c62)
+(Mentorado) Inicia treino:
+![image](https://github.com/user-attachments/assets/5eadc9a1-742d-40e4-a811-a3424880f659)
 
-Tela de escolhas do mentor:
+(Mentorado) Executa treino:
+![image](https://github.com/user-attachments/assets/507519bb-e02f-4013-823e-13c69ba943d6)
+![image](https://github.com/user-attachments/assets/782692dc-e485-4402-9127-d7db683352f8)
 
-![WhatsApp Image 2025-04-07 at 12 08 44](https://github.com/user-attachments/assets/bce133b9-353a-4ebe-b4a3-ba8e1a682299)
+(Mentorado) Finaliza treino:
+![image](https://github.com/user-attachments/assets/7744346a-5cc0-446d-8baf-042174ded67b)
 
-Tela do mentor para criar treinos:
+(Mentorado) Relata dor:
+![image](https://github.com/user-attachments/assets/e69f34c1-b215-4e69-8193-cee5a45b49cd)
 
-![WhatsApp Image 2025-04-07 at 12 10 16](https://github.com/user-attachments/assets/f4ef9160-f5f8-407f-8426-04ae3adf697f)
 
-Tela do mentor para gerenciamento dos mentorados:
+(Mentorado) Acompanhar resultado:
+![image](https://github.com/user-attachments/assets/00a931a3-0d20-45ca-8185-6bbb4e074680)
 
-![WhatsApp Image 2025-04-07 at 12 27 28](https://github.com/user-attachments/assets/e239b308-685b-4745-a9a6-2389f8a8d5dc)
+(Mentor) Acompanhar resultado:
+![image](https://github.com/user-attachments/assets/c980a8bb-6b0a-4dde-8476-c96a66211988)
 
-Tela do mentor para editar treinos:
 
-![WhatsApp Image 2025-04-07 at 12 29 05](https://github.com/user-attachments/assets/68eeaf7c-1b02-459b-bec0-b909cec97fb6)
 
-Tela do mentor quando o mentorado relata dor:
-
-![WhatsApp Image 2025-04-07 at 12 18 22](https://github.com/user-attachments/assets/e7a67f6e-cf45-4015-b8f0-f21c6ca8de1c)
-
-Ranking do mentor (Visão do mentor):
-
-![WhatsApp Image 2025-04-07 at 12 12 44 (1)](https://github.com/user-attachments/assets/af8fab4e-f385-49bd-9c63-de743f5d1ada)
-
-Treino do mentorado:
-
-![WhatsApp Image 2025-04-06 at 21 07 06](https://github.com/user-attachments/assets/a0dcc0b3-f3ec-41ff-8cee-28652e345883)
-
-Exercício atual:
-
-![WhatsApp Image 2025-04-06 at 21 08 07](https://github.com/user-attachments/assets/31f8a674-e499-43b7-ae2a-bb02c1f89542)
-
-Fim do treino:
-
-![WhatsApp Image 2025-04-06 at 21 08 45](https://github.com/user-attachments/assets/bca5bb4b-76ac-4cfb-91cd-2f24944029e9)
-
-Fim do exercício:
-
-![WhatsApp Image 2025-04-06 at 21 09 16](https://github.com/user-attachments/assets/869941cb-5868-41ae-9167-1b191199de77)
-
-Ranking do mentor (Visão do mentorado):
-
-![WhatsApp Image 2025-04-06 at 21 10 09](https://github.com/user-attachments/assets/36450ebf-0c92-466f-8fd8-b6b47d7f8e6b)
 
 ### 3.5 Requisitos Funcionais
 ![Screenshot 2025-04-23 143656](https://github.com/user-attachments/assets/407a082a-67bb-4e5e-8e12-50e39e095be8)
