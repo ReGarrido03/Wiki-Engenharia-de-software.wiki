@@ -86,7 +86,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 3.4 Protótipo
 
-(Mentor e Mentorado): Cadastro na plataforma:
+(Mentor e Mentorado) Cadastro na plataforma:
 ![image](https://github.com/user-attachments/assets/c9b9ab0f-086a-4f3a-b56b-8b13182aec38)
 ![image](https://github.com/user-attachments/assets/d6480fed-cc30-4a2c-bb19-8c40f225ebd3)
 
@@ -105,11 +105,10 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![image](https://github.com/user-attachments/assets/32bc5005-1921-411c-9047-24106bc4f74b)
 
 
-(Mentor) Criar treino:
+(Mentor) Criar treino & Atribuir treino:
+
 ![image](https://github.com/user-attachments/assets/a1ad75ca-be68-474a-bb15-5bb830bf928f)
 
-(Mentor) Atribuir treino:
-![image](https://github.com/user-attachments/assets/2b96a8ce-932d-4f24-bd7a-5201f725b787)
 
 (Mentorado) Inicia treino:
 
