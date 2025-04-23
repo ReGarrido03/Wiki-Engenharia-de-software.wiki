@@ -73,10 +73,19 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 
 
-### 3.2 Especificação do Cenário de Caso de Uso (opcional)
-![Screenshot 2025-04-10 003031](https://github.com/user-attachments/assets/9aa788b5-c88e-4cfb-b35d-8f7b17b9a51c)
+### 3.2 Especificação do Cenário de Caso de Uso 
 
-![Screenshot 2025-04-10 003126](https://github.com/user-attachments/assets/09327f1d-787a-4b86-8df2-5da33818e407)
+![image](https://github.com/user-attachments/assets/3b798b0a-ac12-4945-811d-136136e04a18)
+![image](https://github.com/user-attachments/assets/d6642f9a-34c5-4c55-a8d8-bf6d017ed377)
+![image](https://github.com/user-attachments/assets/2ca5b65e-acbe-4324-9142-3e2454616b79)
+![image](https://github.com/user-attachments/assets/311ca709-780c-49f3-85b4-b59d0d71ba45)
+![image](https://github.com/user-attachments/assets/775d2072-b84a-4b04-9ab0-a1de502be8b2)
+![image](https://github.com/user-attachments/assets/abe0fd50-f7a8-4d1b-ad86-3e35f65b5b23)
+![image](https://github.com/user-attachments/assets/41bb9d98-33a0-4f3d-90dc-5181e0cbe2a4)
+![image](https://github.com/user-attachments/assets/fbfdc214-4e61-4346-a605-2ca4984fbbe6)
+![image](https://github.com/user-attachments/assets/104ee44e-58e8-4371-b770-f6b202979548)
+![image](https://github.com/user-attachments/assets/77fe612f-5111-4f62-af31-5447f251ee63)
+
 
 ### 3.3 Diagrama de Estados
 
