@@ -148,7 +148,7 @@ Ranking do mentor (Visão do mentorado):
 ![WhatsApp Image 2025-04-06 at 21 10 09](https://github.com/user-attachments/assets/36450ebf-0c92-466f-8fd8-b6b47d7f8e6b)
 
 ### 3.5 Requisitos Funcionais
-![Screenshot 2025-04-10 003342](https://github.com/user-attachments/assets/73633723-ee70-4669-a791-a6400ef4535a)
+![Screenshot 2025-04-23 143656](https://github.com/user-attachments/assets/407a082a-67bb-4e5e-8e12-50e39e095be8)
 
 ### 3.6 Requisitos Não Funcionais
 ![Screenshot 2025-04-10 003417](https://github.com/user-attachments/assets/ffaf7417-f477-4fcb-8698-b104cd3a650c)
