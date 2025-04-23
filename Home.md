@@ -151,7 +151,7 @@ Ranking do mentor (Visão do mentorado):
 ![Screenshot 2025-04-23 143656](https://github.com/user-attachments/assets/407a082a-67bb-4e5e-8e12-50e39e095be8)
 
 ### 3.6 Requisitos Não Funcionais
-![Screenshot 2025-04-10 003417](https://github.com/user-attachments/assets/ffaf7417-f477-4fcb-8698-b104cd3a650c)
+![Screenshot 2025-04-23 145433](https://github.com/user-attachments/assets/6584e5a2-f194-4b21-8c35-ccf036d4cd25)
 
 ---
 
