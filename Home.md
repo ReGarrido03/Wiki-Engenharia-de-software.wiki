@@ -96,6 +96,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ### 3.4 Protótipo
 
 (Mentor e Mentorado) Cadastro na plataforma:
+
 ![image](https://github.com/user-attachments/assets/c9b9ab0f-086a-4f3a-b56b-8b13182aec38)
 ![image](https://github.com/user-attachments/assets/d6480fed-cc30-4a2c-bb19-8c40f225ebd3)
 
