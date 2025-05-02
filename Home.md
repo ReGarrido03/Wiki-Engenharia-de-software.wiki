@@ -158,7 +158,21 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ---
 
 ## 4. Modelos de Projeto
-[Inserir diagramas de sequência aplicando padrões GRASP]
+Diagrama de sequência: Criar treino
+
+![Screenshot 2025-05-02 160137](https://github.com/user-attachments/assets/0a86267f-6c54-4b3f-8afd-a93b552c74fb)
+
+Diagrama de sequência: Executar treino
+
+![Screenshot 2025-05-02 165444](https://github.com/user-attachments/assets/59a7f591-347a-4a84-bcd4-ff33396eea24)
+
+Diagrama de sequência: Acompanhar Resultados
+
+
+
+Diagrama de sequência Relatar Dor
+
+
 
 ---
 
