@@ -168,9 +168,12 @@ Diagrama de sequência: Executar treino
 
 Diagrama de sequência: Acompanhar Resultados
 
+![Screenshot 2025-05-02 165514](https://github.com/user-attachments/assets/231dd2a8-4b34-430f-beff-19904e3d75ad)
 
+Diagrama de sequência: Relatar Dor
 
-Diagrama de sequência Relatar Dor
+![Screenshot 2025-05-02 172629](https://github.com/user-attachments/assets/97bad1ec-7fd4-4584-8afa-7d34b7de29a1)
+ 
 
 
 
