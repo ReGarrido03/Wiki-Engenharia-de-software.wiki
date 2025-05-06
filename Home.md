@@ -79,6 +79,11 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![Screenshot 2025-05-05 212547](https://github.com/user-attachments/assets/8122d3fe-7347-470e-a533-1d262d7345e7)
 ![Screenshot 2025-05-05 212612](https://github.com/user-attachments/assets/f81022fa-7c95-4c4d-992e-0db828123fbe)
 ![Screenshot 2025-05-05 212644](https://github.com/user-attachments/assets/f07b7d77-57d9-4278-9f8e-0e3dd082b15f)
+![image](https://github.com/user-attachments/assets/e7b6887e-658f-4073-a2c3-b0c60fe0b668)
+![image](https://github.com/user-attachments/assets/278ca12d-500c-4d01-98ef-43e89139d728)
+![image](https://github.com/user-attachments/assets/031b1d73-c242-4f96-8de1-a7d61a22642d)
+![image](https://github.com/user-attachments/assets/28803090-6fd1-4d02-af93-fbeddcb2c4fb)
+
 
 
 ### 3.3 Diagrama de Estados
