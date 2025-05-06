@@ -114,12 +114,12 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ![image](https://github.com/user-attachments/assets/32bc5005-1921-411c-9047-24106bc4f74b)
 
 
-(Mentor) Criar treino & Atribuir treino:
+(Mentor) Criar treino:
 
 ![image](https://github.com/user-attachments/assets/a1ad75ca-be68-474a-bb15-5bb830bf928f)
 
 
-(Mentorado) Inicia treino:
+(Mentorado) Inicia exercício:
 
 ![image](https://github.com/user-attachments/assets/5eadc9a1-742d-40e4-a811-a3424880f659)
 
@@ -127,9 +127,6 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ![image](https://github.com/user-attachments/assets/507519bb-e02f-4013-823e-13c69ba943d6)
 ![image](https://github.com/user-attachments/assets/782692dc-e485-4402-9127-d7db683352f8)
-
-(Mentorado) Finaliza treino:
-
 ![image](https://github.com/user-attachments/assets/7744346a-5cc0-446d-8baf-042174ded67b)
 
 (Mentorado) Relata dor:
