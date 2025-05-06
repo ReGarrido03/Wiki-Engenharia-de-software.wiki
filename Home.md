@@ -132,6 +132,8 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 (Mentorado) Relata dor:
 
 ![image](https://github.com/user-attachments/assets/e69f34c1-b215-4e69-8193-cee5a45b49cd)
+![WhatsApp Image 2025-04-06 at 21 47 41_5af4e0dc](https://github.com/user-attachments/assets/b4dbfad8-1f4d-4c96-8fb6-86fddba63de1)
+![WhatsApp Image 2025-04-06 at 21 48 11_dc20a243](https://github.com/user-attachments/assets/d8488e89-7665-4c62-87f7-4b576e8d0751)
 
 
 (Mentorado) Acompanhar resultado:
