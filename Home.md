@@ -173,6 +173,9 @@ Diagrama de sequência: Relatar Dor
 ![Screenshot 2025-05-02 172629](https://github.com/user-attachments/assets/97bad1ec-7fd4-4584-8afa-7d34b7de29a1)
  
 
+Diagrama de Classes de Uso:
+![Classe UML](https://github.com/user-attachments/assets/1e9a9708-5cf5-41f7-8137-70d3337ca6c1)
+
 
 
 ---
