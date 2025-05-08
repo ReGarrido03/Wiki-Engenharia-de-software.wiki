@@ -180,7 +180,9 @@ Diagrama de Classes de Projeto:
 ---
 
 ## 5. Modelos de Componentes
-[Inserir diagrama de componentes e especificação da interface]
+Diagrama de componentes:
+
+![Screenshot 2025-05-08 154254](https://github.com/user-attachments/assets/39ce0cf9-981e-4d82-9c20-5d5e730acab9)
 
 ---
 
