@@ -184,6 +184,57 @@ Diagrama de componentes:
 
 ![Screenshot 2025-05-08 204332](https://github.com/user-attachments/assets/b93a7c01-3fc0-4d71-9ad2-3e7e40c1e1e0)
 
+Especificação de Táticas e Padrões de Projeto e Arquitetura
+
+1. Padrões Arquiteturais
+
+Arquitetura em Camadas (Layered Architecture)
+A aplicação será estruturada com a arquitetura em camadas, promovendo separação de responsabilidades e maior coesão interna. As principais camadas são:
+- Camada de Apresentação: Interface gráfica para alunos e mentores.
+- Camada de Aplicação: Contém as regras de negócio relacionadas a treinos, ranking e notificações.
+- Camada de Persistência: Intermedia o acesso ao banco de dados.
+- Camada de Banco de Dados: Responsável pelo armazenamento persistente de informações como treinos, usuários, pontuação e registros de dor.
+
+2. Padrões de Projeto
+
+MVC (Model-View-Controller)
+Utilizado na construção do frontend, separando os dados (Model), a visualização (View) e a lógica de controle (Controller), facilitando a manutenção e evolução da interface do usuário.
+
+Observer
+Adotado para o mecanismo de notificações de dor. Quando o aluno reporta dor, os mentores inscritos são automaticamente notificados, permitindo comunicação assíncrona e desacoplada.
+
+Strategy
+Aplicado na lógica de pontuação do ranking, permitindo a escolha e modificação dinâmica de estratégias de cálculo de pontuação (ex.: pontuação por frequência diária, bônus por sequência de treinos etc.).
+
+Singleton
+Utilizado para componentes que devem ter apenas uma instância ao longo do sistema, como o serviço de envio de notificações ou o serviço de autenticação.
+
+Repository
+Abstrai a camada de persistência de dados, fornecendo uma interface coesa para o acesso aos dados do sistema e facilitando a substituição ou simulação do banco de dados em testes.
+
+3. Táticas de Qualidade
+
+Usabilidade
+- Interfaces diretas, com navegação intuitiva e feedback visual consistente.
+- Exibição clara do progresso do usuário e seu posicionamento no ranking.
+
+Escalabilidade
+- Backend modularizado e preparado para escalabilidade horizontal.
+- Comunicação entre cliente e servidor via APIs RESTful ou GraphQL.
+
+Desempenho
+- Uso de cache em dados de ranking e histórico de treinos.
+- Consultas otimizadas e indexação em banco de dados.
+
+Segurança
+- Autenticação com tokens JWT e controle de acesso por perfil.
+- Criptografia de dados sensíveis e validação de entrada para evitar ataques (ex.: injection).
+
+Manutenibilidade
+- Código modular, bem documentado e com versionamento.
+- Adoção de testes automatizados e princípios SOLID para facilitar refatorações.
+
+
 ---
 
 ## 6. Arquitetura em Camadas
