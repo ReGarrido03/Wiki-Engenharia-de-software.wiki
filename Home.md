@@ -158,19 +158,20 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ## 4. Modelos de Projeto
 Diagrama de sequência: Criar treino
 
-![Screenshot 2025-05-02 160137](https://github.com/user-attachments/assets/0a86267f-6c54-4b3f-8afd-a93b552c74fb)
+![Screenshot 2025-05-17 163747](https://github.com/user-attachments/assets/d58e6edb-5aba-401c-af30-207e2fe95acd)
 
 Diagrama de sequência: Executar treino
 
-![Screenshot 2025-05-02 165444](https://github.com/user-attachments/assets/59a7f591-347a-4a84-bcd4-ff33396eea24)
+![Screenshot 2025-05-17 163737](https://github.com/user-attachments/assets/2a36aeda-4bed-4384-90c7-e19b2baced57)
 
 Diagrama de sequência: Acompanhar Resultados
 
-![Screenshot 2025-05-02 165514](https://github.com/user-attachments/assets/231dd2a8-4b34-430f-beff-19904e3d75ad)
+![Screenshot 2025-05-17 163719](https://github.com/user-attachments/assets/e8371e71-8b00-40f2-8fb3-0e1472f323b0)
 
 Diagrama de sequência: Relatar Dor
 
-![Screenshot 2025-05-02 172629](https://github.com/user-attachments/assets/97bad1ec-7fd4-4584-8afa-7d34b7de29a1)
+![Screenshot 2025-05-17 163728](https://github.com/user-attachments/assets/074113f1-5edd-4878-ae59-80d909be3892)
+
  
 
 Diagrama de Classes de Projeto:
