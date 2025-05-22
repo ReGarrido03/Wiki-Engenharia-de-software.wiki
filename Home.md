@@ -69,7 +69,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 3.1 Diagrama de Casos de Uso
 
-![Screenshot 2025-05-22 003224](https://github.com/user-attachments/assets/e3eff84c-2459-45e8-aa4e-0e7e8d70328d)
+![Screenshot 2025-05-22 122114](https://github.com/user-attachments/assets/c3d85c05-fc8c-4bde-a2da-4514cd46e99e)
 
 
 ### 3.2 Especificação do Cenário de Caso de Uso 
