@@ -68,7 +68,7 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 
 ### 3.1 Diagrama de Casos de Uso
 
-![Screenshot 2025-05-22 122114](https://github.com/user-attachments/assets/c3d85c05-fc8c-4bde-a2da-4514cd46e99e)
+![Screenshot 2025-05-23 164332](https://github.com/user-attachments/assets/1d3541e1-a7a3-49c0-bf86-99a797566328)
 
 
 ### 3.2 Especificação do Cenário de Caso de Uso 
@@ -153,23 +153,34 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 ---
 
 ## 4. Modelos de Projeto
-Diagrama de sequência: Criar treino
+Diagramas de sequência:
 
-![Screenshot 2025-05-17 163747](https://github.com/user-attachments/assets/d58e6edb-5aba-401c-af30-207e2fe95acd)
+Acompanhar Resultados:
+![Screenshot 2025-05-23 164534](https://github.com/user-attachments/assets/57a04507-0f56-4a8d-9c4f-c9886de6ff7d)
 
-Diagrama de sequência: Executar treino
+Acompanha resultados dos mentorados:
+![Screenshot 2025-05-23 164632](https://github.com/user-attachments/assets/d5452e9a-1744-4a62-b618-8a5be315378f)
 
-![Screenshot 2025-05-17 163737](https://github.com/user-attachments/assets/2a36aeda-4bed-4384-90c7-e19b2baced57)
+Avalia Objetivos do mentorado:
+![Screenshot 2025-05-23 164704](https://github.com/user-attachments/assets/37b2475c-41e0-4130-95f9-2aca636f07f4)
 
-Diagrama de sequência: Acompanhar Resultados
+Criar Treino:
+![Screenshot 2025-05-23 164747](https://github.com/user-attachments/assets/01d33a71-c625-4fd7-a26d-8ac169be95eb)
 
-![Screenshot 2025-05-17 163719](https://github.com/user-attachments/assets/e8371e71-8b00-40f2-8fb3-0e1472f323b0)
+Relatar Dor:
+![Screenshot 2025-05-23 164821](https://github.com/user-attachments/assets/8937724a-b696-49cf-9c25-f781f3d31579)
 
-Diagrama de sequência: Relatar Dor
+Afilia-se ao mentor:
+![Screenshot 2025-05-23 164902](https://github.com/user-attachments/assets/1eed979b-fa1b-4f69-9cfe-af9dbb686c72)
 
-![Screenshot 2025-05-17 163728](https://github.com/user-attachments/assets/074113f1-5edd-4878-ae59-80d909be3892)
+Afilia-se a plataforma (mentorado):
+![Screenshot 2025-05-23 164931](https://github.com/user-attachments/assets/ef92690a-3fec-462c-a295-1d09da09485e)
 
- 
+Executa Treino:
+![Screenshot 2025-05-23 164959](https://github.com/user-attachments/assets/60465d8f-79f8-41c4-ac73-c8423a4f0354)
+
+Afilia-se a plataforma (mentor):
+![Screenshot 2025-05-23 165316](https://github.com/user-attachments/assets/33c418b1-b7c7-408b-a862-22d5d7599917)
 
 Diagrama de Classes de Projeto:
 ![Classe UML (2)](https://github.com/user-attachments/assets/088a2ae9-4373-493e-9f3a-541cf9fec935)
