@@ -184,7 +184,8 @@ Afilia-se a plataforma (mentor):
 
 Diagrama de Classes de Projeto:
 
-![image](https://github.com/user-attachments/assets/0aecc65a-6c49-47ea-bf97-02d705c09e12)
+![image](https://github.com/user-attachments/assets/a823557e-e3ee-406e-9322-df0362ada35d)
+
 
 ---
 
