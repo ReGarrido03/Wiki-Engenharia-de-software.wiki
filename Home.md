@@ -192,7 +192,8 @@ Diagrama de Classes de Projeto:
 ## 5. Modelos de Componentes
 Diagrama de componentes:
 
-![Screenshot 2025-05-24 173625](https://github.com/user-attachments/assets/80d6e917-3012-4309-9023-17b2aa9fb6a0)
+![image](https://github.com/user-attachments/assets/11b4ba12-d50d-4501-b5dc-90b2d9d66ab2)
+
 
 Especificação de Táticas e Padrões de Projeto e Arquitetura
 
