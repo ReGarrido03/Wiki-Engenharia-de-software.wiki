@@ -183,6 +183,7 @@ Afilia-se a plataforma (mentor):
 ![Screenshot 2025-05-23 165316](https://github.com/user-attachments/assets/33c418b1-b7c7-408b-a862-22d5d7599917)
 
 Diagrama de Classes de Projeto:
+
 ![image](https://github.com/user-attachments/assets/0aecc65a-6c49-47ea-bf97-02d705c09e12)
 
 ---
@@ -190,8 +191,7 @@ Diagrama de Classes de Projeto:
 ## 5. Modelos de Componentes
 Diagrama de componentes:
 
-
-![Screenshot 2025-05-08 204332](https://github.com/user-attachments/assets/b93a7c01-3fc0-4d71-9ad2-3e7e40c1e1e0)
+![Screenshot 2025-05-24 173625](https://github.com/user-attachments/assets/80d6e917-3012-4309-9023-17b2aa9fb6a0)
 
 Especificação de Táticas e Padrões de Projeto e Arquitetura
 
