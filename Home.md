@@ -183,8 +183,7 @@ Afilia-se a plataforma (mentor):
 ![Screenshot 2025-05-23 165316](https://github.com/user-attachments/assets/33c418b1-b7c7-408b-a862-22d5d7599917)
 
 Diagrama de Classes de Projeto:
-![Classe UML (2)](https://github.com/user-attachments/assets/088a2ae9-4373-493e-9f3a-541cf9fec935)
-
+![image](https://github.com/user-attachments/assets/0aecc65a-6c49-47ea-bf97-02d705c09e12)
 
 ---
 
