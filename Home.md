@@ -248,7 +248,9 @@ Manutenibilidade
 ---
 
 ## 6. Arquitetura em Camadas
-[Divisão em camadas lógicas e distribuição de componentes]
+Diagrama de pacotes:
+
+![image](https://github.com/user-attachments/assets/58c1bfb2-b70e-40bc-adff-dc40aaf43731)
 
 ---
 
