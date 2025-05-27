@@ -156,31 +156,35 @@ Talvez para uma pessoa que nunca esteve em contato com atividade física, o prim
 Diagramas de sequência:
 
 Acompanhar Resultados:
-![Screenshot 2025-05-23 164534](https://github.com/user-attachments/assets/57a04507-0f56-4a8d-9c4f-c9886de6ff7d)
+
 
 Acompanha resultados dos mentorados:
-![Screenshot 2025-05-23 164632](https://github.com/user-attachments/assets/d5452e9a-1744-4a62-b618-8a5be315378f)
+
 
 Avalia Objetivos do mentorado:
-![Screenshot 2025-05-23 164704](https://github.com/user-attachments/assets/37b2475c-41e0-4130-95f9-2aca636f07f4)
+
 
 Criar Treino:
-![Screenshot 2025-05-23 164747](https://github.com/user-attachments/assets/01d33a71-c625-4fd7-a26d-8ac169be95eb)
+
+![image](https://github.com/user-attachments/assets/e30ed4f3-d86a-4690-96d3-a91ffe8ce26f)
 
 Relatar Dor:
-![Screenshot 2025-05-23 164821](https://github.com/user-attachments/assets/8937724a-b696-49cf-9c25-f781f3d31579)
+
+![image](https://github.com/user-attachments/assets/4892b7ed-bddb-4604-98f7-ffeb8e02bef2)
 
 Afilia-se ao mentor:
-![Screenshot 2025-05-23 164902](https://github.com/user-attachments/assets/1eed979b-fa1b-4f69-9cfe-af9dbb686c72)
+
+![image](https://github.com/user-attachments/assets/c661301d-eb0d-4b20-85b2-6fa62f2e0676)
 
 Afilia-se a plataforma (mentorado):
-![Screenshot 2025-05-23 164931](https://github.com/user-attachments/assets/ef92690a-3fec-462c-a295-1d09da09485e)
+
 
 Executa Treino:
-![Screenshot 2025-05-23 164959](https://github.com/user-attachments/assets/60465d8f-79f8-41c4-ac73-c8423a4f0354)
+
+![image](https://github.com/user-attachments/assets/e07384c8-26cb-40c1-8b2b-1e85587908b3)
 
 Afilia-se a plataforma (mentor):
-![Screenshot 2025-05-23 165316](https://github.com/user-attachments/assets/33c418b1-b7c7-408b-a862-22d5d7599917)
+![image](https://github.com/user-attachments/assets/7e4e4afa-a6dc-4fea-9ed6-a32a8dcd9531)
 
 Diagrama de Classes de Projeto:
 
