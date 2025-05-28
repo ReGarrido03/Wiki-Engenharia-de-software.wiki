@@ -206,53 +206,69 @@ Diagrama de componentes:
 
 Especificação de Táticas e Padrões de Projeto e Arquitetura
 
-1. Padrões Arquiteturais
+1. Arquitetura escolhida
 
-Arquitetura em Camadas (Layered Architecture)
-A aplicação será estruturada com a arquitetura em camadas, promovendo separação de responsabilidades e maior coesão interna. As principais camadas são:
-- Camada de Apresentação: Interface gráfica para alunos e mentores.
-- Camada de Aplicação: Contém as regras de negócio relacionadas a treinos, ranking e notificações.
-- Camada de Persistência: Intermedia o acesso ao banco de dados.
-- Camada de Banco de Dados: Responsável pelo armazenamento persistente de informações como treinos, usuários, pontuação e registros de dor.
+Estilo Arquitetural: Modelo MVC (Model-View-Controller)
 
-2. Padrões de Projeto
+Justificativa:
 
-MVC (Model-View-Controller)
-Utilizado na construção do frontend, separando os dados (Model), a visualização (View) e a lógica de controle (Controller), facilitando a manutenção e evolução da interface do usuário.
+Separação de responsabilidades entre:
+- Model: classes responsáveis pela lógica de negócio, como Treino e Sessao.
+- View: interfaces que interagem com os usuários, como TelaCriarTreino.
+- Controller: intermediários que orquestram o fluxo, como TreinoController.
 
-Observer
-Adotado para o mecanismo de notificações de dor. Quando o aluno reporta dor, os mentores inscritos são automaticamente notificados, permitindo comunicação assíncrona e desacoplada.
+Benefícios:
+Facilidade de manutenção, escalabilidade, testabilidade e clareza estrutural.
 
-Strategy
-Aplicado na lógica de pontuação do ranking, permitindo a escolha e modificação dinâmica de estratégias de cálculo de pontuação (ex.: pontuação por frequência diária, bônus por sequência de treinos etc.).
+2. Padrões de Projeto Utilizados
 
-Singleton
-Utilizado para componentes que devem ter apenas uma instância ao longo do sistema, como o serviço de envio de notificações ou o serviço de autenticação.
+Padrão: Singleton
+Aplicação: Sessao gerencia autenticação de forma centralizada.
+Benefício: Garante consistência e evita múltiplas instâncias.
 
-Repository
-Abstrai a camada de persistência de dados, fornecendo uma interface coesa para o acesso aos dados do sistema e facilitando a substituição ou simulação do banco de dados em testes.
+Padrão: Factory Method
+Aplicação: criarNovoTreino() para criar objetos Treino.
+Benefício: Encapsula a lógica de criação e facilita a expansão.
 
-3. Táticas de Qualidade
+Padrão: Command
+Aplicação: Operações como AdicionarExercicio e ConcluirCriacao.
+Benefício: Desacopla a solicitação da execução e permite extensões (como Undo).
 
-Usabilidade
-- Interfaces diretas, com navegação intuitiva e feedback visual consistente.
-- Exibição clara do progresso do usuário e seu posicionamento no ranking.
+Padrão: Observer
+Aplicação: Notificação automática entre Mentorado e Mentor.
+Benefício: Mantém o mentor informado sobre atividades do mentorado.
 
-Escalabilidade
-- Backend modularizado e preparado para escalabilidade horizontal.
-- Comunicação entre cliente e servidor via APIs RESTful ou GraphQL.
+Padrão: Template Method
+Aplicação: Processo padronizado de criação de treinos.
+Benefício: Garante um fluxo consistente e permite variações controladas.
 
-Desempenho
-- Uso de cache em dados de ranking e histórico de treinos.
-- Consultas otimizadas e indexação em banco de dados.
+Padrão: Dependency Injection
+Aplicação: Controllers recebem dependências via injeção.
+Benefício: Facilita manutenção e testes unitários.
 
-Segurança
-- Autenticação com tokens JWT e controle de acesso por perfil.
-- Criptografia de dados sensíveis e validação de entrada para evitar ataques (ex.: injection).
+3. Táticas Arquiteturais Adotadas
 
-Manutenibilidade
-- Código modular, bem documentado e com versionamento.
-- Adoção de testes automatizados e princípios SOLID para facilitar refatorações.
+Tática: Disponibilidade
+Objetivo: Garantir funcionamento consistente.
+Aplicação: Sessao como Singleton; validação de sessões.
+
+Tática: Escalabilidade
+Objetivo: Permitir crescimento do sistema.
+Aplicação: Separação clara entre módulos; uso de Observer.
+
+Tática: Segurança
+Objetivo: Garantir proteção de dados e acesso.
+Aplicação: Validação de sessão (validarSessao()), autenticação, autorização e logs.
+
+Tática: Manutenibilidade
+Objetivo: Facilitar evoluções futuras.
+Aplicação: Uso de padrões (Factory, DI), e separação MVC.
+
+Tática: Desempenho
+Objetivo: Minimizar tempos de resposta.
+Aplicação: Consultas otimizadas e possível uso de cache.
+
+
 
 
 ---
