@@ -281,7 +281,11 @@ Diagrama de pacotes:
 ---
 
 ## 7.Plano de Teste
+![image](https://github.com/user-attachments/assets/65e6826c-59dc-431f-a22c-ee38031bb43e)
 
 ![image](https://github.com/user-attachments/assets/20d71641-9e05-41cc-9a56-e46a67e1c969)
 ![image](https://github.com/user-attachments/assets/65aeb50a-d3af-492a-948c-3faa834c5429)
+
+![image](https://github.com/user-attachments/assets/bfa9485c-9aab-4b73-aeed-c41009f472b4)
+
 
