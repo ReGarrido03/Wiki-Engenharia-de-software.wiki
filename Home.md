@@ -280,6 +280,8 @@ Diagrama de pacotes:
 
 ---
 
-## 7. Modelo de Implantação
-[Inserir diagrama de Deployment com tecnologias utilizadas]
+## 7.Plano de Teste
+
+![image](https://github.com/user-attachments/assets/20d71641-9e05-41cc-9a56-e46a67e1c969)
+![image](https://github.com/user-attachments/assets/65aeb50a-d3af-492a-948c-3faa834c5429)
 
