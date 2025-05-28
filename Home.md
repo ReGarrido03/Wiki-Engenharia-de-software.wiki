@@ -157,11 +157,16 @@ Diagramas de sequência:
 
 Acompanhar Resultados:
 
+![image](https://github.com/user-attachments/assets/84af2b8b-3d26-4d2f-a96f-4e0d9e1d0839)
+
 
 Acompanha resultados dos mentorados:
 
+![image](https://github.com/user-attachments/assets/b0772d5b-6b95-4d42-8290-2db15e924723)
 
 Avalia Objetivos do mentorado:
+
+![image](https://github.com/user-attachments/assets/fb863715-4fbe-4565-a36c-44d0b8d9ff97)
 
 
 Criar Treino:
@@ -177,6 +182,8 @@ Afilia-se ao mentor:
 ![image](https://github.com/user-attachments/assets/c661301d-eb0d-4b20-85b2-6fa62f2e0676)
 
 Afilia-se a plataforma (mentorado):
+
+![image](https://github.com/user-attachments/assets/d7cb4d4c-6625-4508-b1a7-d27890deb981)
 
 
 Executa Treino:
