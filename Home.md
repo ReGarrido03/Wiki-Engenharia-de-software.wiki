@@ -205,7 +205,7 @@ Diagrama de componentes:
 ![image](https://github.com/user-attachments/assets/11b4ba12-d50d-4501-b5dc-90b2d9d66ab2)
 
 
-Especificação de Táticas e Padrões de Projeto e Arquitetura
+#Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 1. Arquitetura escolhida
 
