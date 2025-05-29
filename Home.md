@@ -195,7 +195,8 @@ Afilia-se a plataforma (mentor):
 
 Diagrama de Classes de Projeto:
 
-![image](https://github.com/user-attachments/assets/df5947c4-23b5-47e1-9115-24c841e3c895)
+![image](https://github.com/user-attachments/assets/a97f1bcf-e29f-41aa-8ca3-1ae29e6a5f92)
+
 ---
 
 ## 5. Modelos de Componentes
