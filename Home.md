@@ -284,6 +284,9 @@ Diagrama de pacotes:
 ![image](https://github.com/user-attachments/assets/65e6826c-59dc-431f-a22c-ee38031bb43e)
 
 ![image](https://github.com/user-attachments/assets/20d71641-9e05-41cc-9a56-e46a67e1c969)
+![image](https://github.com/user-attachments/assets/54353795-1b1a-4edc-9dd0-c48d0609e84b)
+![image](https://github.com/user-attachments/assets/22a3c34f-d55f-4eb3-bd98-5a830929a350)
+
 
 ![image](https://github.com/user-attachments/assets/bfa9485c-9aab-4b73-aeed-c41009f472b4)
 
